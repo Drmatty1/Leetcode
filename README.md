@@ -466,6 +466,7 @@
 | [1770-maximum-score-from-performing-multiplication-operations](https://github.com/Drmatty1/Leetcode/tree/master/1770-maximum-score-from-performing-multiplication-operations) |
 | [1792-maximum-average-pass-ratio](https://github.com/Drmatty1/Leetcode/tree/master/1792-maximum-average-pass-ratio) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Drmatty1/Leetcode/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [1828-queries-on-number-of-points-inside-a-circle](https://github.com/Drmatty1/Leetcode/tree/master/1828-queries-on-number-of-points-inside-a-circle) |
 | [1840-maximum-building-height](https://github.com/Drmatty1/Leetcode/tree/master/1840-maximum-building-height) |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/Drmatty1/Leetcode/tree/master/1846-maximum-element-after-decreasing-and-rearranging) |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/Drmatty1/Leetcode/tree/master/1855-maximum-distance-between-a-pair-of-values) |
@@ -723,6 +724,7 @@
 | [1685-sum-of-absolute-differences-in-a-sorted-array](https://github.com/Drmatty1/Leetcode/tree/master/1685-sum-of-absolute-differences-in-a-sorted-array) |
 | [1686-stone-game-vi](https://github.com/Drmatty1/Leetcode/tree/master/1686-stone-game-vi) |
 | [1690-stone-game-vii](https://github.com/Drmatty1/Leetcode/tree/master/1690-stone-game-vii) |
+| [1828-queries-on-number-of-points-inside-a-circle](https://github.com/Drmatty1/Leetcode/tree/master/1828-queries-on-number-of-points-inside-a-circle) |
 | [1840-maximum-building-height](https://github.com/Drmatty1/Leetcode/tree/master/1840-maximum-building-height) |
 | [1872-stone-game-viii](https://github.com/Drmatty1/Leetcode/tree/master/1872-stone-game-viii) |
 | [1922-count-good-numbers](https://github.com/Drmatty1/Leetcode/tree/master/1922-count-good-numbers) |
@@ -1361,6 +1363,7 @@
 | [0149-max-points-on-a-line](https://github.com/Drmatty1/Leetcode/tree/master/0149-max-points-on-a-line) |
 | [0223-rectangle-area](https://github.com/Drmatty1/Leetcode/tree/master/0223-rectangle-area) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/Drmatty1/Leetcode/tree/master/1401-circle-and-rectangle-overlapping) |
+| [1828-queries-on-number-of-points-inside-a-circle](https://github.com/Drmatty1/Leetcode/tree/master/1828-queries-on-number-of-points-inside-a-circle) |
 ## Brainteaser
 |  |
 | ------- |
