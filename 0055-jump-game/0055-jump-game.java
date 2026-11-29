@@ -7,16 +7,14 @@ class Solution {
 
         while(i<nums.length-1){
             
-            for(int t=i+1; t<=i+nums[i] && t<nums.length; t++){
+            for(int t=i+1; t<=i+nums[i]; t++){
                 if(far <= t+nums[t]){
                     far = t+nums[t];
                     nextJump = t;
                 }
-                // if(far >= nums.length-1) return true;
+                if(far >= nums.length-1) return true;
             }
-
-            if(i+nums[i] >= nums.length-1) return true;
-
+            
             if( i == nextJump) return false;
             i = nextJump;
         }
