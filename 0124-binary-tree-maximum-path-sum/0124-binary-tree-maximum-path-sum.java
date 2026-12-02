@@ -14,6 +14,8 @@
  * }
  */
 class Solution {
+    int maxSum = Integer.MIN_VALUE;
+
     int inf = 100000000;
     // int[]  best path sum, best ans
     int[] sol(TreeNode r){
@@ -31,7 +33,26 @@ class Solution {
 
         return new int[]{bestPathSum,bestAns};
     }
+
+    int maxGain(TreeNode node) {
+        if (node == null) return 0;
+
+        // Ignore negative subtree contributions by clamping at 0
+        int leftGain = Math.max(0, maxGain(node.left));
+        int rightGain = Math.max(0, maxGain(node.right));
+
+        // 1. Update global answer with the path turning at `node`
+        int currentArch = node.val + leftGain + rightGain;
+        maxSum = Math.max(maxSum, currentArch);
+
+        // 2. Return the best single branch upward to `node`'s parent
+        return node.val + Math.max(leftGain, rightGain);
+    }
+
     public int maxPathSum(TreeNode root) {
-        return sol(root)[1];
+        // return sol(root)[1];
+
+        maxGain(root);
+        return maxSum;
     }
 }
