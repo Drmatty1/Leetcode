@@ -6,26 +6,28 @@ class Solution {
         int q = target/s;
         int r  = target%s;
 
-        int []a = new int[2*n];
-        for(int i=0; i<2*n; i++) a[i] = nums[i%n];
+        // int []a = new int[2*n];
+        // for(int i=0; i<2*n; i++) a[i] = nums[i%n];
+        int []a = nums;
 
         int i=0, j=0;
         int res = 3*n;
         int sum = 0;
         target = r;
-        
+
         while(j<2*n){
             if(sum == target){
-                res = Math.min(res,j-i);
-                sum -= a[i];
+                res = Math.min(res,(j-i+n)%n);
+                sum -= a[i%n];
                 i++;
             }
             else if(sum > target){
-                sum -= a[i];
+                sum -= a[i%n];
                 i++;
             }
             else{
-                sum += a[j++];
+                sum += a[j%n];
+                j++;
             }
 
         }
