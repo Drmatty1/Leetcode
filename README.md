@@ -4,6 +4,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Drmatty1/Leetcode/tree/master/0001-two-sum) |
 | [0041-first-missing-positive](https://github.com/Drmatty1/Leetcode/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/Drmatty1/Leetcode/tree/master/0049-group-anagrams) |
 | [0138-copy-list-with-random-pointer](https://github.com/Drmatty1/Leetcode/tree/master/0138-copy-list-with-random-pointer) |
@@ -359,6 +360,7 @@
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Drmatty1/Leetcode/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/Drmatty1/Leetcode/tree/master/0011-container-with-most-water) |
 | [0041-first-missing-positive](https://github.com/Drmatty1/Leetcode/tree/master/0041-first-missing-positive) |
 | [0048-rotate-image](https://github.com/Drmatty1/Leetcode/tree/master/0048-rotate-image) |
