@@ -17,7 +17,7 @@ class Solution {
 
         while(j<2*n){
             if(sum == target){
-                res = Math.min(res,(j-i+n)%n);
+                res = Math.min(res,j-i);
                 sum -= a[i%n];
                 i++;
             }
