@@ -10,26 +10,21 @@ class Solution {
         // for(int i=0; i<2*n; i++) a[i] = nums[i%n];
         int []a = nums;
 
-        int i=0, j=0;
-        int res = 3*n;
-        int sum = 0;
-        target = r;
+        int i = 0;
+        int res = 3 * n;
+        long sum = 0;
 
-        while(j<2*n){
-            if(sum == target){
-                res = Math.min(res,j-i);
-                sum -= a[i%n];
+        for (int j = 0; j < 2 * n; j++) {
+            sum += nums[j % n];
+
+            while (sum > r && i <= j) {
+                sum -= nums[i % n];
                 i++;
             }
-            else if(sum > target){
-                sum -= a[i%n];
-                i++;
-            }
-            else{
-                sum += a[j%n];
-                j++;
-            }
 
+            if (sum == r) {
+                res = Math.min(res, j - i + 1);
+            }
         }
 
         if(res == 3*n) return -1;
