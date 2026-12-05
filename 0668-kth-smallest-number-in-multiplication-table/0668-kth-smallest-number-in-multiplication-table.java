@@ -1,23 +1,24 @@
 class Solution {
-    int findRank(int r, int c, int t){
-        if(r>c) return findRank(c,r,t);
+    boolean findRank(int r, int c, int t, int k){
+        
         int j = c, i = 1;
         int rank = 0;
-        while(i<=r && j>=0){
+        while(i<=r && j>=1){
             if(i*j > t) j--;
             else{
                 rank += j;
                 i++;
             }
+            if(rank>=k) return true;
         }
-        return rank;
+        return false;
     }
     public int findKthNumber(int m, int n, int k) {
         int l = 1, h = m*n;
         int ps = -1;
         while(l<=h){
             int mid = (h-l)/2+l;
-            if(findRank(m,n,mid) >= k){
+            if(findRank(m,n,mid,k)){
                 ps = mid;
                 h = mid-1;
             }
