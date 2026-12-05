@@ -1,6 +1,6 @@
 class Solution {
     int findRank(int r, int c, int t){
-        if(r<c) return findRank(c,r,t);
+        if(r>c) return findRank(c,r,t);
         int j = c, i = 1;
         int rank = 0;
         while(i<=r && j>=0){
