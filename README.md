@@ -356,6 +356,7 @@
 | [1882-process-tasks-using-servers](https://github.com/Drmatty1/Leetcode/tree/master/1882-process-tasks-using-servers) |
 | [2054-two-best-non-overlapping-events](https://github.com/Drmatty1/Leetcode/tree/master/2054-two-best-non-overlapping-events) |
 | [2163-minimum-difference-in-sums-after-removal-of-elements](https://github.com/Drmatty1/Leetcode/tree/master/2163-minimum-difference-in-sums-after-removal-of-elements) |
+| [2203-minimum-weighted-subgraph-with-the-required-paths](https://github.com/Drmatty1/Leetcode/tree/master/2203-minimum-weighted-subgraph-with-the-required-paths) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Drmatty1/Leetcode/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2344-minimum-deletions-to-make-array-divisible](https://github.com/Drmatty1/Leetcode/tree/master/2344-minimum-deletions-to-make-array-divisible) |
 | [2353-design-a-food-rating-system](https://github.com/Drmatty1/Leetcode/tree/master/2353-design-a-food-rating-system) |
@@ -965,6 +966,7 @@
 | [1928-minimum-cost-to-reach-destination-in-time](https://github.com/Drmatty1/Leetcode/tree/master/1928-minimum-cost-to-reach-destination-in-time) |
 | [2076-process-restricted-friend-requests](https://github.com/Drmatty1/Leetcode/tree/master/2076-process-restricted-friend-requests) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Drmatty1/Leetcode/tree/master/2097-valid-arrangement-of-pairs) |
+| [2203-minimum-weighted-subgraph-with-the-required-paths](https://github.com/Drmatty1/Leetcode/tree/master/2203-minimum-weighted-subgraph-with-the-required-paths) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/Drmatty1/Leetcode/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2685-count-the-number-of-complete-components](https://github.com/Drmatty1/Leetcode/tree/master/2685-count-the-number-of-complete-components) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/Drmatty1/Leetcode/tree/master/3286-find-a-safe-walk-through-a-grid) |
@@ -1464,6 +1466,7 @@
 | [0743-network-delay-time](https://github.com/Drmatty1/Leetcode/tree/master/0743-network-delay-time) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Drmatty1/Leetcode/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/Drmatty1/Leetcode/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
+| [2203-minimum-weighted-subgraph-with-the-required-paths](https://github.com/Drmatty1/Leetcode/tree/master/2203-minimum-weighted-subgraph-with-the-required-paths) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/Drmatty1/Leetcode/tree/master/3286-find-a-safe-walk-through-a-grid) |
 | [3620-network-recovery-pathways](https://github.com/Drmatty1/Leetcode/tree/master/3620-network-recovery-pathways) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Drmatty1/Leetcode/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
