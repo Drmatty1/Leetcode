@@ -28,8 +28,7 @@ class Solution {
         return false;
 
     }
-
-    public int swimInWater(int[][] grid) {
+    int sol_1(int[][] grid) {
         int n = grid.length;
         int l = 0, h = n*n;
         int ps = -1;
@@ -42,6 +41,77 @@ class Solution {
             else l = mid+1;
         }
         return ps;
+    }
+
+    int sol_2(int[][] grid) {
+
+        int n = grid.length;
+
+        int[][] dist = new int[n][n];
+
+        for (int[] row : dist) {
+            Arrays.fill(row, Integer.MAX_VALUE);
+        }
+
+        int[][] dirs = {
+            {0, 1}, {0, -1},
+            {1, 0}, {-1, 0}
+        };
+
+        PriorityQueue<int[]> pq = new PriorityQueue<>(
+            (a, b) -> Integer.compare(a[2], b[2])
+        );
+
+        dist[0][0] = grid[0][0];
+
+        pq.offer(new int[]{0, 0, grid[0][0]});
+
+        while (!pq.isEmpty()) {
+
+            int[] curr = pq.poll();
+
+            int r = curr[0];
+            int c = curr[1];
+            int time = curr[2];
+
+            if (time > dist[r][c]) continue;
+
+            if (r == n - 1 && c == n - 1) {
+                return time;
+            }
+
+            for (int[] d : dirs) {
+
+                int nr = r + d[0];
+                int nc = c + d[1];
+
+                if (nr < 0 || nc < 0 ||
+                    nr >= n || nc >= n) {
+                    continue;
+                }
+
+                int newTime = Math.max(
+                    time,
+                    grid[nr][nc]
+                );
+
+                if (newTime < dist[nr][nc]) {
+
+                    dist[nr][nc] = newTime;
+
+                    pq.offer(new int[]{
+                        nr, nc, newTime
+                    });
+                }
+            }
+        }
+
+        return -1;
+    }
+
+
+    public int swimInWater(int[][] grid) {
+        return sol_2(grid);
     }
 }
 // 3 2
