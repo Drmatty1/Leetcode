@@ -8,7 +8,7 @@ class Solution {
             return ;
         }
 
-        for(int j=i; j<n; j++){
+        for(int j=i; j<Math.min(n, i + 10); j++){
             String sub = s.substring(i,j+1);
             if(set.contains(sub)){
                 String newString = (res=="")?sub:(res+" "+sub);
