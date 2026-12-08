@@ -1732,4 +1732,8 @@
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/Drmatty1/Leetcode/tree/master/2097-valid-arrangement-of-pairs) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/Drmatty1/Leetcode/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
