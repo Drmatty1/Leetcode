@@ -1,72 +1,29 @@
-class Solution {
-    List<String> ans;
-    String s;
-    int target;
-    int n;
-    String []op = {"*","+","-"};
-
-    long evaluate(String s) {
-        long result = 0;
-        long num = 0;
-        long prev = 0;
-
-        char operator = '+';
-
-        for (int i = 0; i <= s.length(); i++) {
-            char ch = (i == s.length()) ? '+' : s.charAt(i);
-
-            if (i < s.length() && Character.isDigit(ch)) {
-                num = num * 10 + (ch - '0');
-                continue;
-            }
-
-            if (operator == '+') {
-                result += prev;
-                prev = num;
-            }
-            else if (operator == '-') {
-                result += prev;
-                prev = -num;
-            }
-            else if (operator == '*') {
-                prev = prev * num;
-            }
-
-            operator = ch;
-            num = 0;
-        }
-
-        return result + prev;
-    }
-
-    void sol(int i, String temp){
-        if(i==n){
-            if(evaluate(temp)==target) ans.add(temp);
-            return ;
-        }
-        for(int j=i; j<n; j++){
-
-            if(j > i && s.charAt(i) == '0') break;
-            
-            String sub = s.substring(i, j + 1);
-
-            // First operand: no operator
-            if (i == 0) {
-                sol(j + 1, sub);
-            }
-            else {
-                for (String o : op) {
-                    sol(j + 1, temp + o + sub);
-                }
-            }
-        }
-    }
+public class Solution {
     public List<String> addOperators(String num, int target) {
-        s = num;
-        this.target = target;
-        n = s.length();
-        ans = new ArrayList<>();
-        sol(0,"");
-        return ans;
+        List<String> rst = new ArrayList<String>();
+        if(num == null || num.length() == 0) return rst;
+        helper(rst, "", num, target, 0, 0, 0);
+        return rst;
+    }
+    public void helper(List<String> rst, String path, String num, int target, int pos, long eval, long multed){
+        if(pos == num.length()){
+            if(target == eval)
+                rst.add(path);
+            return;
+        }
+        for(int i = pos; i < num.length(); i++){
+            if(i != pos && num.charAt(pos) == '0') break;
+            long cur = Long.parseLong(num.substring(pos, i + 1));
+            if(pos == 0){
+                helper(rst, path + cur, num, target, i + 1, cur, cur);
+            }
+            else{
+                helper(rst, path + "+" + cur, num, target, i + 1, eval + cur , cur);
+                
+                helper(rst, path + "-" + cur, num, target, i + 1, eval -cur, -cur);
+                
+                helper(rst, path + "*" + cur, num, target, i + 1, eval - multed + multed * cur, multed * cur );
+            }
+        }
     }
 }
