@@ -1,26 +1,19 @@
 class Solution {
-    void solve( int l, int r, int n, StringBuilder t, List<String>ans ){
-    
-        if( r == n ){ 
-            ans.add(new String(t));
-            return;
+    List<String> res = new ArrayList<>();
+
+    void dfs(int O, int C, String cur){
+        if(O==0 && C==0){
+            res.add(cur);
+            return ;
         }
-        if( l<n ){
-            t.append("(");
-            solve(l+1,r,n,t,ans);
-            t.delete(t.length() - 1, t.length());
-        }
-        if( r<l ){
-            t.append(")");
-            solve(l,r+1,n,t,ans);
-            t.delete(t.length() - 1, t.length());
-        }
-        
+        if(O>0) dfs(O-1,C,cur+"(");
+        if(C>O) dfs(O,C-1,cur+")");
     }
     public List<String> generateParenthesis(int n) {
-        List<String> ans = new ArrayList<>();
-        StringBuilder t = new StringBuilder();
-        solve(0,0,n,t, ans);
-        return ans;
+        if(n==1) return List.of("()");
+
+        dfs(n,n,"");
+        
+        return res;
     }
 }
