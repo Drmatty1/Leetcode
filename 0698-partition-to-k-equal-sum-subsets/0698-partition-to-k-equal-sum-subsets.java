@@ -48,7 +48,7 @@ class Solution {
 
         int target = sum / k;
 
-        nums = nums.clone();
+        // nums = nums.clone();
         Arrays.sort(nums);
 
         // Descending order
