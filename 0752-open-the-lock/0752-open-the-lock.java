@@ -14,6 +14,8 @@ class Solution {
 
         while(!currLevel.isEmpty()){
             Set<String> nextLevel = new HashSet<>();
+            
+            set.addAll(currLevel);
 
             for(String w: currLevel){
 
@@ -41,7 +43,7 @@ class Solution {
             }
             ans++;
             currLevel = nextLevel;
-            set.addAll(currLevel);
+            
         }
 
         return -1;
