@@ -27,6 +27,7 @@
 | [0567-permutation-in-string](https://github.com/Drmatty1/Leetcode/tree/master/0567-permutation-in-string) |
 | [0621-task-scheduler](https://github.com/Drmatty1/Leetcode/tree/master/0621-task-scheduler) |
 | [0710-random-pick-with-blacklist](https://github.com/Drmatty1/Leetcode/tree/master/0710-random-pick-with-blacklist) |
+| [0752-open-the-lock](https://github.com/Drmatty1/Leetcode/tree/master/0752-open-the-lock) |
 | [0767-reorganize-string](https://github.com/Drmatty1/Leetcode/tree/master/0767-reorganize-string) |
 | [0846-hand-of-straights](https://github.com/Drmatty1/Leetcode/tree/master/0846-hand-of-straights) |
 | [0930-binary-subarrays-with-sum](https://github.com/Drmatty1/Leetcode/tree/master/0930-binary-subarrays-with-sum) |
@@ -119,6 +120,7 @@
 | [0678-valid-parenthesis-string](https://github.com/Drmatty1/Leetcode/tree/master/0678-valid-parenthesis-string) |
 | [0696-count-binary-substrings](https://github.com/Drmatty1/Leetcode/tree/master/0696-count-binary-substrings) |
 | [0712-minimum-ascii-delete-sum-for-two-strings](https://github.com/Drmatty1/Leetcode/tree/master/0712-minimum-ascii-delete-sum-for-two-strings) |
+| [0752-open-the-lock](https://github.com/Drmatty1/Leetcode/tree/master/0752-open-the-lock) |
 | [0767-reorganize-string](https://github.com/Drmatty1/Leetcode/tree/master/0767-reorganize-string) |
 | [0796-rotate-string](https://github.com/Drmatty1/Leetcode/tree/master/0796-rotate-string) |
 | [0856-score-of-parentheses](https://github.com/Drmatty1/Leetcode/tree/master/0856-score-of-parentheses) |
@@ -462,6 +464,7 @@
 | [0665-non-decreasing-array](https://github.com/Drmatty1/Leetcode/tree/master/0665-non-decreasing-array) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/Drmatty1/Leetcode/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [0710-random-pick-with-blacklist](https://github.com/Drmatty1/Leetcode/tree/master/0710-random-pick-with-blacklist) |
+| [0752-open-the-lock](https://github.com/Drmatty1/Leetcode/tree/master/0752-open-the-lock) |
 | [0778-swim-in-rising-water](https://github.com/Drmatty1/Leetcode/tree/master/0778-swim-in-rising-water) |
 | [0835-image-overlap](https://github.com/Drmatty1/Leetcode/tree/master/0835-image-overlap) |
 | [0846-hand-of-straights](https://github.com/Drmatty1/Leetcode/tree/master/0846-hand-of-straights) |
@@ -973,6 +976,7 @@
 | [0542-01-matrix](https://github.com/Drmatty1/Leetcode/tree/master/0542-01-matrix) |
 | [0684-redundant-connection](https://github.com/Drmatty1/Leetcode/tree/master/0684-redundant-connection) |
 | [0743-network-delay-time](https://github.com/Drmatty1/Leetcode/tree/master/0743-network-delay-time) |
+| [0752-open-the-lock](https://github.com/Drmatty1/Leetcode/tree/master/0752-open-the-lock) |
 | [0778-swim-in-rising-water](https://github.com/Drmatty1/Leetcode/tree/master/0778-swim-in-rising-water) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Drmatty1/Leetcode/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0909-snakes-and-ladders](https://github.com/Drmatty1/Leetcode/tree/master/0909-snakes-and-ladders) |
@@ -1779,4 +1783,5 @@
 | [0126-word-ladder-ii](https://github.com/Drmatty1/Leetcode/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/Drmatty1/Leetcode/tree/master/0127-word-ladder) |
 | [0433-minimum-genetic-mutation](https://github.com/Drmatty1/Leetcode/tree/master/0433-minimum-genetic-mutation) |
+| [0752-open-the-lock](https://github.com/Drmatty1/Leetcode/tree/master/0752-open-the-lock) |
 <!---LeetCode Topics End-->
