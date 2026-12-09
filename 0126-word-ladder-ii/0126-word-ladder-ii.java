@@ -7,53 +7,41 @@ class Solution {
     // BFS: Store all shortest-path parents
     void bfs(String begin, String end) {
 
-        Queue<String> q = new LinkedList<>();
-        Set<String> visited = new HashSet<>();
+        Set<String> currentLevel = new HashSet<>();
+        currentLevel.add(begin);
 
-        q.add(begin);
+        Set<String> visited = new HashSet<>();
         visited.add(begin);
 
         boolean found = false;
 
-        while (!q.isEmpty() && !found) {
-
-            int size = q.size();
+        while (!currentLevel.isEmpty() && !found) {
 
             Set<String> nextLevel = new HashSet<>();
+            // here we can elimite visited by using
+            // set.removeAll(currLevel);
 
-            for (int i = 0; i < size; i++) {
-
-                String curr = q.poll();
+            for (String curr: currentLevel) {
                 char[] arr = curr.toCharArray();
 
                 for (int j = 0; j < arr.length; j++) {
 
                     char original = arr[j];
-
                     for (char k = 'a'; k <= 'z'; k++) {
 
                         if (k == original) continue;
-
                         arr[j] = k;
                         String temp = new String(arr);
 
-                        if (set.contains(temp)
-                            && !visited.contains(temp)) {
-
-                            parents.computeIfAbsent(
-                                temp, x -> new ArrayList<>()
-                            ).add(curr);
-
-                            if (nextLevel.add(temp)) {
-                                q.add(temp);
-                            }
+                        if (set.contains(temp) && !visited.contains(temp)) {
+                            parents.computeIfAbsent(temp, x -> new ArrayList<>()).add(curr);
+                            nextLevel.add(temp) ;    
                         }
                     }
-
                     arr[j] = original;
                 }
             }
-
+            currentLevel = nextLevel;
             visited.addAll(nextLevel);
 
             if (nextLevel.contains(end)) {
@@ -96,22 +84,16 @@ class Solution {
 
         if (!set.contains(endWord)) return ans;
 
-        if (beginWord.equals(endWord)) {
-            ans.add(new ArrayList<>(
-                Arrays.asList(beginWord)
-            ));
-            return ans;
-        }
 
         // Step 1: BFS
         bfs(beginWord, endWord);
 
-        // Step 2: DFS
+        // check path possbile!!
         if (!parents.containsKey(endWord)) return ans;
 
+        // Step 2: DFS
         List<String> path = new ArrayList<>();
         path.add(endWord);
-
         dfs(endWord, beginWord, path);
 
         return ans;
