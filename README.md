@@ -8,6 +8,7 @@
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Drmatty1/Leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0041-first-missing-positive](https://github.com/Drmatty1/Leetcode/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/Drmatty1/Leetcode/tree/master/0049-group-anagrams) |
+| [0127-word-ladder](https://github.com/Drmatty1/Leetcode/tree/master/0127-word-ladder) |
 | [0138-copy-list-with-random-pointer](https://github.com/Drmatty1/Leetcode/tree/master/0138-copy-list-with-random-pointer) |
 | [0139-word-break](https://github.com/Drmatty1/Leetcode/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/Drmatty1/Leetcode/tree/master/0140-word-break-ii) |
@@ -92,6 +93,7 @@
 | [0068-text-justification](https://github.com/Drmatty1/Leetcode/tree/master/0068-text-justification) |
 | [0097-interleaving-string](https://github.com/Drmatty1/Leetcode/tree/master/0097-interleaving-string) |
 | [0115-distinct-subsequences](https://github.com/Drmatty1/Leetcode/tree/master/0115-distinct-subsequences) |
+| [0127-word-ladder](https://github.com/Drmatty1/Leetcode/tree/master/0127-word-ladder) |
 | [0131-palindrome-partitioning](https://github.com/Drmatty1/Leetcode/tree/master/0131-palindrome-partitioning) |
 | [0132-palindrome-partitioning-ii](https://github.com/Drmatty1/Leetcode/tree/master/0132-palindrome-partitioning-ii) |
 | [0139-word-break](https://github.com/Drmatty1/Leetcode/tree/master/0139-word-break) |
@@ -947,6 +949,7 @@
 ## Breadth-First Search
 |  |
 | ------- |
+| [0127-word-ladder](https://github.com/Drmatty1/Leetcode/tree/master/0127-word-ladder) |
 | [0130-surrounded-regions](https://github.com/Drmatty1/Leetcode/tree/master/0130-surrounded-regions) |
 | [0199-binary-tree-right-side-view](https://github.com/Drmatty1/Leetcode/tree/master/0199-binary-tree-right-side-view) |
 | [0207-course-schedule](https://github.com/Drmatty1/Leetcode/tree/master/0207-course-schedule) |
@@ -1752,4 +1755,8 @@
 |  |
 | ------- |
 | [0051-n-queens](https://github.com/Drmatty1/Leetcode/tree/master/0051-n-queens) |
+## Bidirectional Search
+|  |
+| ------- |
+| [0127-word-ladder](https://github.com/Drmatty1/Leetcode/tree/master/0127-word-ladder) |
 <!---LeetCode Topics End-->
