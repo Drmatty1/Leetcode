@@ -78,9 +78,13 @@ class Solution {
                 if(curr.equals(endWord)) return count;
                 
                 char []arr = curr.toCharArray();
+
                 for( int j= 0; j<curr.length(); j++){
+                    
+                    char prev = arr[j];
+
                     for(int k='a'; k<='z'; k++){
-                        char prev = arr[j];
+                        
                         arr[j] = (char)k;
                         String temp = new String(arr);
                         if(set.contains(temp) && !vis.contains(temp)){
