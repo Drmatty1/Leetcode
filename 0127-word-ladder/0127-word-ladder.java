@@ -87,7 +87,7 @@ class Solution {
                             q.add(temp);
                             vis.add(temp);
                         }
-                        arr[j] = prev;
+                        // arr[j] = prev;
                     }
                 }
                 
