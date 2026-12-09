@@ -77,8 +77,8 @@ class Solution {
                 String curr = q.poll();
                 if(curr.equals(endWord)) return count;
                 
+                char []arr = curr.toCharArray();
                 for( int j= 0; j<curr.length(); j++){
-                    char []arr = curr.toCharArray();
                     for(int k='a'; k<='z'; k++){
                         char prev = arr[j];
                         arr[j] = (char)k;
@@ -87,7 +87,7 @@ class Solution {
                             q.add(temp);
                             vis.add(temp);
                         }
-                        // arr[j] = prev;
+                        arr[j] = prev;
                     }
                 }
                 
