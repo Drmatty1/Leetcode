@@ -25,7 +25,7 @@ class Solution {
                     char original = curr[j];
                     for(int i=-1; i<=1; i+=1){
                         if(i==0) continue;
-                        
+
                         curr[j] = (char)('0' + (original - '0' + i + 10) % 10);
                         String temp = new String(curr);
                 
@@ -40,8 +40,8 @@ class Solution {
                 }
             }
             ans++;
-            set.addAll(currLevel);
             currLevel = nextLevel;
+            set.addAll(currLevel);
         }
 
         return -1;
