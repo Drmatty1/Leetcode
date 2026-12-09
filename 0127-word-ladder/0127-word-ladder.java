@@ -58,7 +58,7 @@ class Solution {
 
     }
 
-    public int ladderLength(String beginWord, String endWord, List<String> wordList) {
+    int sol_OP(String beginWord, String endWord, List<String> wordList) {
        
         Set<String> set = new HashSet(wordList);
         if( !set.contains(endWord)) return 0;
@@ -84,7 +84,7 @@ class Solution {
                     char prev = arr[j];
 
                     for(int k='a'; k<='z'; k++){
-                        
+
                         arr[j] = (char)k;
                         String temp = new String(arr);
                         if(set.contains(temp) && !vis.contains(temp)){
@@ -101,5 +101,66 @@ class Solution {
 
         return 0;
 
+    }
+
+    int sol_OP_2Way(String beginWord, String endWord, List<String> wordList) {
+        HashSet<String> set = new HashSet<>(wordList);
+        if (!set.contains(endWord)) return 0;
+
+        HashSet<String> begin = new HashSet<>();
+        HashSet<String> end = new HashSet<>();
+        HashSet<String> vis = new HashSet<>();
+
+        begin.add(beginWord);
+        end.add(endWord);
+        vis.add(beginWord);
+        vis.add(endWord);
+
+        int step = 1;
+
+        while (!begin.isEmpty() && !end.isEmpty()) {
+            if (begin.size() > end.size()) {
+                HashSet<String> temp = begin;
+                begin = end;
+                end = temp;
+            }
+
+            HashSet<String> nextLevel = new HashSet<>();
+            step++; // Counting the next level we are about to generate
+
+            for (String curr : begin) {
+                char[] chars = curr.toCharArray();
+
+                for (int i = 0; i < chars.length; i++) {
+                    char original = chars[i];
+
+                    for (char c = 'a'; c <= 'z'; c++) {
+                        if (c == original) continue;
+                        chars[i] = c;
+
+                        String next = new String(chars);
+
+                        
+                        if (end.contains(next)) return step;
+
+                        if (set.contains(next) && !vis.contains(next)) {
+                            vis.add(next);
+                            nextLevel.add(next);
+                        }
+                    }
+                    chars[i] = original;
+                }
+            }
+
+            begin = nextLevel;
+        }
+
+        return 0;
+    }
+
+
+    public int ladderLength(String beginWord, String endWord, List<String> wordList) {
+       
+        return sol_OP_2Way(beginWord, endWord, wordList);
     }
 }
