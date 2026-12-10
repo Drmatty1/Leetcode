@@ -1,3 +1,67 @@
+
+class Solution {
+
+    int[][] h, state;
+    int m, n;
+
+    public List<List<Integer>> pacificAtlantic(int[][] heights) {
+
+        h = heights;
+        m = h.length;
+        n = h[0].length;
+
+        state = new int[m][n];
+
+        List<List<Integer>> res = new ArrayList<>();
+
+        // Pacific: Left and Top boundaries
+        for (int i = 0; i < m; i++) {
+            dfs(i, 0, 1, 0, res);
+        }
+
+        for (int j = 0; j < n; j++) {
+            dfs(0, j, 1, 0, res);
+        }
+
+        // Atlantic: Right and Bottom boundaries
+        for (int i = 0; i < m; i++) {
+            dfs(i, n - 1, 2, 0, res);
+        }
+
+        for (int j = 0; j < n; j++) {
+            dfs(m - 1, j, 2, 0, res);
+        }
+
+        return res;
+    }
+
+    void dfs(int r, int c, int mask, int prev,
+             List<List<Integer>> res) {
+
+        if (r < 0 || r >= m || c < 0 || c >= n ||
+            (state[r][c] & mask) != 0 ||
+            h[r][c] < prev) {
+            return;
+        }
+
+        state[r][c] |= mask;
+
+        // Both oceans can reach this cell
+        if (state[r][c] == 3) {
+            res.add(Arrays.asList(r, c));
+        }
+
+        int curr = h[r][c];
+
+        dfs(r + 1, c, mask, curr, res);
+        dfs(r - 1, c, mask, curr, res);
+        dfs(r, c + 1, mask, curr, res);
+        dfs(r, c - 1, mask, curr, res);
+    }
+}
+
+// simple logic
+/**
 class Solution {
     public List<List<Integer>> pacificAtlantic(int[][] heights) {
         List<List<Integer>> result = new ArrayList<>();
@@ -78,3 +142,5 @@ class Solution {
         }
     }
 }
+ */
+
