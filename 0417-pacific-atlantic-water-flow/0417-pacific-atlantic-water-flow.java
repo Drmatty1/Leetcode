@@ -42,7 +42,8 @@ class Solution {
         // 3. Any cell reached by both oceans will have count == 2
         for (int r = 0; r < m; r++) {
             for (int c = 0; c < n; c++) {
-                if (count[r][c] == 2) {
+                // if (count[r][c] == 2) {
+                if(visitedPacific[r][c] && visitedAtlantic[r][c] ){
                     result.add(Arrays.asList(r, c));
                 }
             }
