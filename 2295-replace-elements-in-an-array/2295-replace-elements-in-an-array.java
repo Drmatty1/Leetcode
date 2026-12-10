@@ -7,7 +7,7 @@ class Solution {
         for(int []op : operations){
             int idx = map.get(op[0]);
             nums[idx] = op[1];
-            map.remove(op[0]);
+            // map.remove(op[0]);
             map.put(op[1],idx);
         }
         return nums;
