@@ -5,7 +5,7 @@ class Solution {
 
         int m = heights.length;
         int n = heights[0].length;
-        int[][] count = new int[m][n];
+        // int[][] count = new int[m][n];
 
         // 1. BFS for Pacific (top row = 0, left col = 0)
         Queue<int[]> pacificQueue = new LinkedList<>();
@@ -21,7 +21,7 @@ class Solution {
                 visitedPacific[0][c] = true;
             }
         }
-        runBFS(heights, pacificQueue, visitedPacific, count);
+        runBFS(heights, pacificQueue, visitedPacific );
 
         // 2. BFS for Atlantic (bottom row = m - 1, right col = n - 1)
         Queue<int[]> atlanticQueue = new LinkedList<>();
@@ -37,13 +37,13 @@ class Solution {
                 visitedAtlantic[m - 1][c] = true;
             }
         }
-        runBFS(heights, atlanticQueue, visitedAtlantic, count);
+        runBFS(heights, atlanticQueue, visitedAtlantic);
 
         // 3. Any cell reached by both oceans will have count == 2
         for (int r = 0; r < m; r++) {
             for (int c = 0; c < n; c++) {
-                if (count[r][c] == 2) {
-                // if(visitedPacific[r][c] && visitedAtlantic[r][c] ){
+                // if (count[r][c] == 2) {
+                if(visitedPacific[r][c] && visitedAtlantic[r][c] ){
                     result.add(Arrays.asList(r, c));
                 }
             }
@@ -52,7 +52,7 @@ class Solution {
         return result;
     }
 
-    private void runBFS(int[][] heights, Queue<int[]> queue, boolean[][] visited, int[][] count) {
+    private void runBFS(int[][] heights, Queue<int[]> queue, boolean[][] visited ) {
         int m = heights.length;
         int n = heights[0].length;
         int[][] dirs = {{-1, 0}, {1, 0}, {0, -1}, {0, 1}};
@@ -61,7 +61,7 @@ class Solution {
             int[] curr = queue.poll();
             int r = curr[0];
             int c = curr[1];
-            count[r][c]++; // Increment for this ocean
+            // count[r][c]++; // Increment for this ocean
 
             for (int[] dir : dirs) {
                 int nr = r + dir[0];
