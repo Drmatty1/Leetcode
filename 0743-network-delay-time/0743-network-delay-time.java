@@ -1,5 +1,5 @@
 class Solution {
-    public int networkDelayTime(int[][] times, int n, int k) {
+    int sol1(int[][] times, int n, int k) {
 
         List<List<int[]>> adj = new ArrayList<>();
         for(int i=0; i<=n; i++) adj.add(new ArrayList<>());
@@ -47,5 +47,10 @@ class Solution {
         }
 
         return min;
+    }
+
+    public int networkDelayTime(int[][] times, int n, int k) {
+
+        return sol1(times,n,k);
     }
 }
