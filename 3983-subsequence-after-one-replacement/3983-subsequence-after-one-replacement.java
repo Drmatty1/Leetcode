@@ -57,7 +57,7 @@ class Solution {
             int l = (i>0) ? pre[i-1] : -1;
             int r = (i<n1-1) ? suf[i+1] : n2 ;
 
-            if( l == -1 && i > 0 ) continue;
+            if( l == -1 && i > 0 ) return false;
             if( r == -1 && i < n1-1 ) continue;
             
             if( r-l > 1 ) return true;
@@ -85,7 +85,9 @@ class Solution {
         char []a = s.toCharArray();
         char []b = t.toCharArray();
     
-        return solOP_DP(a,b);
-        
+        // return solOP_DP(a,b);
+        return solPreSuff(s,t);
     }
 }
+// 0 2 3
+// 0 2 3
