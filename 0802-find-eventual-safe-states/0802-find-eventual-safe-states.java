@@ -7,7 +7,6 @@ class Solution {
         if(dp[u] != null ) return dp[u];
 
         if(g[u].length == 0){ 
-            ans.add(u);
             return dp[u] = true;
         }
 
@@ -18,19 +17,16 @@ class Solution {
             vis.remove(next);
         }
 
-        dp[u]  = (count==g[u].length);
-        if(dp[u]) ans.add(u);
-
-        return dp[u] ;
+        return dp[u]  = (count==g[u].length);
     }
     public List<Integer> eventualSafeNodes(int[][] graph) {
         ans = new ArrayList<>();
         n = graph.length;
         dp = new Boolean[n+1];
         vis = new HashSet<>();
-        for(int i=0; i<n; i++) dfs(graph,i);
+        for(int i=0; i<n; i++) if(dfs(graph,i)) ans.add(i);
 
-        Collections.sort(ans);
+        // Collections.sort(ans);
         return ans;
     }
 }
