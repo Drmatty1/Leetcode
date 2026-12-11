@@ -1,7 +1,7 @@
 class Solution {
     int m,n;
     boolean dfs(int [][]g1,  int [][]g2, int i, int j){
-        if(g1[i][j]==0 && g2[i][j] == 1) return false;
+        if(g1[i][j]==0) return false;
 
         g2[i][j] = 0;
         boolean ans = true;
@@ -19,7 +19,7 @@ class Solution {
         int ans =0;
         for(int i=0; i<m; i++){
             for(int j=0; j<n; j++){
-                if(grid2[i][j]==1 && grid1[i][j] == 1){
+                if(grid2[i][j]==1){
                     ans += dfs(grid1,grid2,i,j)?1:0;
                 }
             }
