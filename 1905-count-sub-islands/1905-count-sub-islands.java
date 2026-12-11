@@ -19,7 +19,7 @@ class Solution {
         int ans =0;
         for(int i=0; i<m; i++){
             for(int j=0; j<n; j++){
-                if(grid2[i][j]==1){
+                if(grid2[i][j]==1 && grid1[i][j] == 1){
                     ans += dfs(grid1,grid2,i,j)?1:0;
                 }
             }
