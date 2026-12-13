@@ -1507,6 +1507,7 @@
 | [0570-managers-with-at-least-5-direct-reports](https://github.com/Drmatty1/Leetcode/tree/master/0570-managers-with-at-least-5-direct-reports) |
 | [0584-find-customer-referee](https://github.com/Drmatty1/Leetcode/tree/master/0584-find-customer-referee) |
 | [0595-big-countries](https://github.com/Drmatty1/Leetcode/tree/master/0595-big-countries) |
+| [0601-human-traffic-of-stadium](https://github.com/Drmatty1/Leetcode/tree/master/0601-human-traffic-of-stadium) |
 | [0610-triangle-judgement](https://github.com/Drmatty1/Leetcode/tree/master/0610-triangle-judgement) |
 | [0620-not-boring-movies](https://github.com/Drmatty1/Leetcode/tree/master/0620-not-boring-movies) |
 | [0626-exchange-seats](https://github.com/Drmatty1/Leetcode/tree/master/0626-exchange-seats) |
