@@ -52,6 +52,7 @@
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Drmatty1/Leetcode/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1980-find-unique-binary-string](https://github.com/Drmatty1/Leetcode/tree/master/1980-find-unique-binary-string) |
 | [2013-detect-squares](https://github.com/Drmatty1/Leetcode/tree/master/2013-detect-squares) |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/Drmatty1/Leetcode/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2196-create-binary-tree-from-descriptions](https://github.com/Drmatty1/Leetcode/tree/master/2196-create-binary-tree-from-descriptions) |
 | [2295-replace-elements-in-an-array](https://github.com/Drmatty1/Leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [2352-equal-row-and-column-pairs](https://github.com/Drmatty1/Leetcode/tree/master/2352-equal-row-and-column-pairs) |
@@ -162,6 +163,7 @@
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Drmatty1/Leetcode/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [1980-find-unique-binary-string](https://github.com/Drmatty1/Leetcode/tree/master/1980-find-unique-binary-string) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Drmatty1/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/Drmatty1/Leetcode/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2116-check-if-a-parentheses-string-can-be-valid](https://github.com/Drmatty1/Leetcode/tree/master/2116-check-if-a-parentheses-string-can-be-valid) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/Drmatty1/Leetcode/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Drmatty1/Leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -570,6 +572,7 @@
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Drmatty1/Leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Drmatty1/Leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Drmatty1/Leetcode/tree/master/2097-valid-arrangement-of-pairs) |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/Drmatty1/Leetcode/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2155-all-divisions-with-the-highest-score-of-a-binary-array](https://github.com/Drmatty1/Leetcode/tree/master/2155-all-divisions-with-the-highest-score-of-a-binary-array) |
 | [2163-minimum-difference-in-sums-after-removal-of-elements](https://github.com/Drmatty1/Leetcode/tree/master/2163-minimum-difference-in-sums-after-removal-of-elements) |
 | [2196-create-binary-tree-from-descriptions](https://github.com/Drmatty1/Leetcode/tree/master/2196-create-binary-tree-from-descriptions) |
@@ -1068,6 +1071,7 @@
 | [1928-minimum-cost-to-reach-destination-in-time](https://github.com/Drmatty1/Leetcode/tree/master/1928-minimum-cost-to-reach-destination-in-time) |
 | [2076-process-restricted-friend-requests](https://github.com/Drmatty1/Leetcode/tree/master/2076-process-restricted-friend-requests) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Drmatty1/Leetcode/tree/master/2097-valid-arrangement-of-pairs) |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/Drmatty1/Leetcode/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2203-minimum-weighted-subgraph-with-the-required-paths](https://github.com/Drmatty1/Leetcode/tree/master/2203-minimum-weighted-subgraph-with-the-required-paths) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/Drmatty1/Leetcode/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2685-count-the-number-of-complete-components](https://github.com/Drmatty1/Leetcode/tree/master/2685-count-the-number-of-complete-components) |
@@ -1085,6 +1089,7 @@
 | [0310-minimum-height-trees](https://github.com/Drmatty1/Leetcode/tree/master/0310-minimum-height-trees) |
 | [0802-find-eventual-safe-states](https://github.com/Drmatty1/Leetcode/tree/master/0802-find-eventual-safe-states) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Drmatty1/Leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/Drmatty1/Leetcode/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [3620-network-recovery-pathways](https://github.com/Drmatty1/Leetcode/tree/master/3620-network-recovery-pathways) |
 ## Divide and Conquer
 |  |
@@ -1827,6 +1832,7 @@
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Drmatty1/Leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/Drmatty1/Leetcode/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 ## Bellman–Ford Algorithm
 |  |
 | ------- |
