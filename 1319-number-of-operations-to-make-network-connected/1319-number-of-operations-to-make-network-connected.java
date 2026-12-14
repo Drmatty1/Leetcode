@@ -1,9 +1,11 @@
 class Solution {
     class DSU{
         int []par;
+        int components;
         DSU(int n){
             par = new int[n];
             for(int i=0; i<n; i++) par[i] = i;
+            components = n;
         }
         int find(int i){ 
             if(i == par[i]) return i;
@@ -13,6 +15,7 @@ class Solution {
             int pa = find(a), pb = find(b);
             if(pa != pb){
                 par[pb] = pa;
+                components--;
             }
         }
     }
@@ -25,9 +28,9 @@ class Solution {
             dsu.union(e[0],e[1]);
         }
 
-        int count = 0;
-        for(int i=0; i<n; i++) if(dsu.par[i] == i) count++;
+        // int count = 0;
+        // for(int i=0; i<n; i++) if(dsu.par[i] == i) count++;
 
-        return count-1;
+        return dsu.components-1;
     }
 }
