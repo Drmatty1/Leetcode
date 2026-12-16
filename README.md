@@ -1902,4 +1902,8 @@
 |  |
 | ------- |
 | [0307-range-sum-query-mutable](https://github.com/Drmatty1/Leetcode/tree/master/0307-range-sum-query-mutable) |
+## Treap
+|  |
+| ------- |
+| [0315-count-of-smaller-numbers-after-self](https://github.com/Drmatty1/Leetcode/tree/master/0315-count-of-smaller-numbers-after-self) |
 <!---LeetCode Topics End-->
