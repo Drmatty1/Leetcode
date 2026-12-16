@@ -1,4 +1,48 @@
 class Solution {
+  
+    int solOP(int[] nums) {
+        int n = nums.length;
+
+        // dp0[i] = Longest non-decreasing subarray ending at i, no replacement.
+        // dp0[i] = nums[i] >= nums[i-1] ? dp0[i-1] + 1 : 1
+
+        // dp1[i] = Longest subarray ending at i, using at most one
+        // replacement before i.
+        // dp1[i] = max(2, dp1[i-1]+1, dp0[i-2]+2)
+        // Conditions: nums[i]>=nums[i-1], nums[i]>=nums[i-2] respectively.
+
+        int prev2Dp0 = 0; // dp0[i - 2]
+        int prevDp0 = 1;  // dp0[i - 1]
+        int prevDp1 = 1;  // dp1[i - 1]
+        int ans = 1;
+
+        for (int i = 1; i < n; i++) {
+            // dp0[i]
+            int currDp0 = (nums[i] >= nums[i - 1]) ? prevDp0 + 1 : 1;
+
+            // dp1[i]
+            int currDp1 = 2; // Replace nums[i-1]
+
+            if (nums[i] >= nums[i - 1]) {
+                currDp1 = Math.max(currDp1, prevDp1 + 1); // Extend dp1[i-1]
+            }
+            if (i >= 2 && nums[i] >= nums[i - 2]) {
+                currDp1 = Math.max(currDp1, prev2Dp0 + 2); // Replace nums[i-1]
+            }
+
+            // Replace nums[i] and extend dp0[i-1]
+            int replaceHere = prevDp0 + 1;
+
+            ans = Math.max(ans, Math.max(currDp1, replaceHere));
+
+            // Roll DP states
+            prev2Dp0 = prevDp0;
+            prevDp0 = currDp0;
+            prevDp1 = currDp1;
+        }
+
+        return ans;
+    }
 
     public int longestSubarray(int[] nums) {
         int n = nums.length;
