@@ -484,6 +484,7 @@
 | [0646-maximum-length-of-pair-chain](https://github.com/Drmatty1/Leetcode/tree/master/0646-maximum-length-of-pair-chain) |
 | [0665-non-decreasing-array](https://github.com/Drmatty1/Leetcode/tree/master/0665-non-decreasing-array) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/Drmatty1/Leetcode/tree/master/0698-partition-to-k-equal-sum-subsets) |
+| [0699-falling-squares](https://github.com/Drmatty1/Leetcode/tree/master/0699-falling-squares) |
 | [0710-random-pick-with-blacklist](https://github.com/Drmatty1/Leetcode/tree/master/0710-random-pick-with-blacklist) |
 | [0721-accounts-merge](https://github.com/Drmatty1/Leetcode/tree/master/0721-accounts-merge) |
 | [0752-open-the-lock](https://github.com/Drmatty1/Leetcode/tree/master/0752-open-the-lock) |
@@ -1565,6 +1566,7 @@
 | [0315-count-of-smaller-numbers-after-self](https://github.com/Drmatty1/Leetcode/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0327-count-of-range-sum](https://github.com/Drmatty1/Leetcode/tree/master/0327-count-of-range-sum) |
 | [0493-reverse-pairs](https://github.com/Drmatty1/Leetcode/tree/master/0493-reverse-pairs) |
+| [0699-falling-squares](https://github.com/Drmatty1/Leetcode/tree/master/0699-falling-squares) |
 | [1395-count-number-of-teams](https://github.com/Drmatty1/Leetcode/tree/master/1395-count-number-of-teams) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/Drmatty1/Leetcode/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Drmatty1/Leetcode/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -1620,6 +1622,7 @@
 | [0327-count-of-range-sum](https://github.com/Drmatty1/Leetcode/tree/master/0327-count-of-range-sum) |
 | [0363-max-sum-of-rectangle-no-larger-than-k](https://github.com/Drmatty1/Leetcode/tree/master/0363-max-sum-of-rectangle-no-larger-than-k) |
 | [0493-reverse-pairs](https://github.com/Drmatty1/Leetcode/tree/master/0493-reverse-pairs) |
+| [0699-falling-squares](https://github.com/Drmatty1/Leetcode/tree/master/0699-falling-squares) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/Drmatty1/Leetcode/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/Drmatty1/Leetcode/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2353-design-a-food-rating-system](https://github.com/Drmatty1/Leetcode/tree/master/2353-design-a-food-rating-system) |
