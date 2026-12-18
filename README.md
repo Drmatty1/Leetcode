@@ -1575,6 +1575,7 @@
 | [1667-fix-names-in-a-table](https://github.com/Drmatty1/Leetcode/tree/master/1667-fix-names-in-a-table) |
 | [1683-invalid-tweets](https://github.com/Drmatty1/Leetcode/tree/master/1683-invalid-tweets) |
 | [1978-employees-whose-manager-left-the-company](https://github.com/Drmatty1/Leetcode/tree/master/1978-employees-whose-manager-left-the-company) |
+| [3220-odd-and-even-transactions](https://github.com/Drmatty1/Leetcode/tree/master/3220-odd-and-even-transactions) |
 ## Segment Tree
 |  |
 | ------- |
