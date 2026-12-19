@@ -1566,6 +1566,7 @@
 | [1075-project-employees-i](https://github.com/Drmatty1/Leetcode/tree/master/1075-project-employees-i) |
 | [1148-article-views-i](https://github.com/Drmatty1/Leetcode/tree/master/1148-article-views-i) |
 | [1193-monthly-transactions-i](https://github.com/Drmatty1/Leetcode/tree/master/1193-monthly-transactions-i) |
+| [1211-queries-quality-and-percentage](https://github.com/Drmatty1/Leetcode/tree/master/1211-queries-quality-and-percentage) |
 | [1321-restaurant-growth](https://github.com/Drmatty1/Leetcode/tree/master/1321-restaurant-growth) |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/Drmatty1/Leetcode/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
 | [1407-top-travellers](https://github.com/Drmatty1/Leetcode/tree/master/1407-top-travellers) |
