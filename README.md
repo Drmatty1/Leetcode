@@ -1572,6 +1572,7 @@
 | [1148-article-views-i](https://github.com/Drmatty1/Leetcode/tree/master/1148-article-views-i) |
 | [1164-product-price-at-a-given-date](https://github.com/Drmatty1/Leetcode/tree/master/1164-product-price-at-a-given-date) |
 | [1193-monthly-transactions-i](https://github.com/Drmatty1/Leetcode/tree/master/1193-monthly-transactions-i) |
+| [1204-last-person-to-fit-in-the-bus](https://github.com/Drmatty1/Leetcode/tree/master/1204-last-person-to-fit-in-the-bus) |
 | [1211-queries-quality-and-percentage](https://github.com/Drmatty1/Leetcode/tree/master/1211-queries-quality-and-percentage) |
 | [1321-restaurant-growth](https://github.com/Drmatty1/Leetcode/tree/master/1321-restaurant-growth) |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/Drmatty1/Leetcode/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
