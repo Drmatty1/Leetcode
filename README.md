@@ -1587,6 +1587,7 @@
 | [1667-fix-names-in-a-table](https://github.com/Drmatty1/Leetcode/tree/master/1667-fix-names-in-a-table) |
 | [1683-invalid-tweets](https://github.com/Drmatty1/Leetcode/tree/master/1683-invalid-tweets) |
 | [1731-the-number-of-employees-which-report-to-each-employee](https://github.com/Drmatty1/Leetcode/tree/master/1731-the-number-of-employees-which-report-to-each-employee) |
+| [1873-calculate-special-bonus](https://github.com/Drmatty1/Leetcode/tree/master/1873-calculate-special-bonus) |
 | [1907-count-salary-categories](https://github.com/Drmatty1/Leetcode/tree/master/1907-count-salary-categories) |
 | [1934-confirmation-rate](https://github.com/Drmatty1/Leetcode/tree/master/1934-confirmation-rate) |
 | [1978-employees-whose-manager-left-the-company](https://github.com/Drmatty1/Leetcode/tree/master/1978-employees-whose-manager-left-the-company) |
