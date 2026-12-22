@@ -1584,6 +1584,7 @@
 | [1204-last-person-to-fit-in-the-bus](https://github.com/Drmatty1/Leetcode/tree/master/1204-last-person-to-fit-in-the-bus) |
 | [1211-queries-quality-and-percentage](https://github.com/Drmatty1/Leetcode/tree/master/1211-queries-quality-and-percentage) |
 | [1321-restaurant-growth](https://github.com/Drmatty1/Leetcode/tree/master/1321-restaurant-growth) |
+| [1327-list-the-products-ordered-in-a-period](https://github.com/Drmatty1/Leetcode/tree/master/1327-list-the-products-ordered-in-a-period) |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/Drmatty1/Leetcode/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
 | [1393-capital-gainloss](https://github.com/Drmatty1/Leetcode/tree/master/1393-capital-gainloss) |
 | [1407-top-travellers](https://github.com/Drmatty1/Leetcode/tree/master/1407-top-travellers) |
