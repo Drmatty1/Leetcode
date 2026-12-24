@@ -832,6 +832,7 @@
 | [0279-perfect-squares](https://github.com/Drmatty1/Leetcode/tree/master/0279-perfect-squares) |
 | [0282-expression-add-operators](https://github.com/Drmatty1/Leetcode/tree/master/0282-expression-add-operators) |
 | [0292-nim-game](https://github.com/Drmatty1/Leetcode/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/Drmatty1/Leetcode/tree/master/0319-bulb-switcher) |
 | [0343-integer-break](https://github.com/Drmatty1/Leetcode/tree/master/0343-integer-break) |
 | [0357-count-numbers-with-unique-digits](https://github.com/Drmatty1/Leetcode/tree/master/0357-count-numbers-with-unique-digits) |
 | [0368-largest-divisible-subset](https://github.com/Drmatty1/Leetcode/tree/master/0368-largest-divisible-subset) |
@@ -1727,6 +1728,7 @@
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/Drmatty1/Leetcode/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/Drmatty1/Leetcode/tree/master/0319-bulb-switcher) |
 | [2396-strictly-palindromic-number](https://github.com/Drmatty1/Leetcode/tree/master/2396-strictly-palindromic-number) |
 ## Data Stream
 |  |
