@@ -1,5 +1,5 @@
 class Solution {
-    static int []dp;
+    static final int []dp = new int[1000001];
     int sol(int num) {
         if(num== 0)  return 0;
         if(dp[num] != 0) return dp[num];
@@ -8,7 +8,6 @@ class Solution {
         return dp[num] = 1+sol(num-1);
     }
     public int numberOfSteps(int num) {
-        dp = new int[num+1];
         return sol(num);
     }
 }
