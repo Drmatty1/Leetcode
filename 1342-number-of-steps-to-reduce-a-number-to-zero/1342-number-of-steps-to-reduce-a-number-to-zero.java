@@ -1,5 +1,5 @@
 class Solution {
-    int []dp;
+    static int []dp;
     int sol(int num) {
         if(num== 0)  return 0;
         if(dp[num] != 0) return dp[num];
