@@ -9,8 +9,12 @@ class Solution {
     }
     public long minimumTime(int[] time, int totalTrips) {
 
-        long l=0, h = (long)1e12;
+        long l=0, h = (long)1e14;
         long ps = 0;
+
+        for(int t: time) {
+            h = Math.min(h, (long)t*totalTrips);
+        }
 
         while(l<=h){
             long mid = (h-l)/2+l;
