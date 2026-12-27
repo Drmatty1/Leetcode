@@ -1,5 +1,6 @@
 class Solution {
-    public boolean carPooling(int[][] trips, int capacity) {
+
+    boolean sol1(int[][] trips, int capacity) {
         
         PriorityQueue<int[]> pq = new PriorityQueue<>((a,b)->a[2]-b[2]);
         Arrays.sort(trips,(a,b)->a[1]-b[1]);
@@ -18,5 +19,28 @@ class Solution {
         }
 
         return true;
+    }
+
+    boolean sol2(int[][] trips, int capacity) {
+        
+        int []lineSweep = new int[1001];
+        for(int []t: trips){
+            lineSweep[t[1]] += t[0];
+            lineSweep[t[2]] -= t[0];
+        }
+
+        int curr = 0;
+        for(int e: lineSweep){
+            curr += e;
+            if(curr>capacity) return false;
+        }
+        return true;
+    }
+
+    public boolean carPooling(int[][] trips, int capacity) {
+        
+        // return sol1(trips,capacity);
+
+        return sol2(trips,capacity);
     }
 }
