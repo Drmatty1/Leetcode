@@ -860,6 +860,7 @@
 | [0282-expression-add-operators](https://github.com/Drmatty1/Leetcode/tree/master/0282-expression-add-operators) |
 | [0292-nim-game](https://github.com/Drmatty1/Leetcode/tree/master/0292-nim-game) |
 | [0319-bulb-switcher](https://github.com/Drmatty1/Leetcode/tree/master/0319-bulb-switcher) |
+| [0326-power-of-three](https://github.com/Drmatty1/Leetcode/tree/master/0326-power-of-three) |
 | [0343-integer-break](https://github.com/Drmatty1/Leetcode/tree/master/0343-integer-break) |
 | [0357-count-numbers-with-unique-digits](https://github.com/Drmatty1/Leetcode/tree/master/0357-count-numbers-with-unique-digits) |
 | [0368-largest-divisible-subset](https://github.com/Drmatty1/Leetcode/tree/master/0368-largest-divisible-subset) |
@@ -1355,6 +1356,7 @@
 | [0224-basic-calculator](https://github.com/Drmatty1/Leetcode/tree/master/0224-basic-calculator) |
 | [0233-number-of-digit-one](https://github.com/Drmatty1/Leetcode/tree/master/0233-number-of-digit-one) |
 | [0241-different-ways-to-add-parentheses](https://github.com/Drmatty1/Leetcode/tree/master/0241-different-ways-to-add-parentheses) |
+| [0326-power-of-three](https://github.com/Drmatty1/Leetcode/tree/master/0326-power-of-three) |
 | [0486-predict-the-winner](https://github.com/Drmatty1/Leetcode/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/Drmatty1/Leetcode/tree/master/0509-fibonacci-number) |
 | [1545-find-kth-bit-in-nth-binary-string](https://github.com/Drmatty1/Leetcode/tree/master/1545-find-kth-bit-in-nth-binary-string) |
