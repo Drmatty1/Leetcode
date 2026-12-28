@@ -1,13 +1,13 @@
 class Solution {
-    
     public int reverseBits(int n) {
-        
-        int ans= 0 ,power = 31;
-        while( power >= 0 ){
-            ans |= (n%2)<<power;
-            n = n>>1;
-            power--;
+        int ans = 0;
+
+        for (int i = 0; i < 32; i++) {
+            ans <<= 1;
+            ans |= (n & 1);
+            n >>>= 1;
         }
+
         return ans;
     }
 }
