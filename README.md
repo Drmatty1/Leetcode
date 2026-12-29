@@ -112,6 +112,7 @@
 | [0132-palindrome-partitioning-ii](https://github.com/Drmatty1/Leetcode/tree/master/0132-palindrome-partitioning-ii) |
 | [0139-word-break](https://github.com/Drmatty1/Leetcode/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/Drmatty1/Leetcode/tree/master/0140-word-break-ii) |
+| [0168-excel-sheet-column-title](https://github.com/Drmatty1/Leetcode/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/Drmatty1/Leetcode/tree/master/0171-excel-sheet-column-number) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/Drmatty1/Leetcode/tree/master/0211-design-add-and-search-words-data-structure) |
 | [0212-word-search-ii](https://github.com/Drmatty1/Leetcode/tree/master/0212-word-search-ii) |
@@ -858,6 +859,7 @@
 | [0069-sqrtx](https://github.com/Drmatty1/Leetcode/tree/master/0069-sqrtx) |
 | [0096-unique-binary-search-trees](https://github.com/Drmatty1/Leetcode/tree/master/0096-unique-binary-search-trees) |
 | [0149-max-points-on-a-line](https://github.com/Drmatty1/Leetcode/tree/master/0149-max-points-on-a-line) |
+| [0168-excel-sheet-column-title](https://github.com/Drmatty1/Leetcode/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/Drmatty1/Leetcode/tree/master/0171-excel-sheet-column-number) |
 | [0172-factorial-trailing-zeroes](https://github.com/Drmatty1/Leetcode/tree/master/0172-factorial-trailing-zeroes) |
 | [0223-rectangle-area](https://github.com/Drmatty1/Leetcode/tree/master/0223-rectangle-area) |
