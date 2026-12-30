@@ -17,6 +17,29 @@ class BSTIterator {
     Deque<TreeNode> stack ;
     public BSTIterator(TreeNode root) {
         stack = new ArrayDeque<>();
+        stack.push(root);
+    }
+    
+    public int next() {
+        while(stack.peek().left != null){
+            stack.push(stack.peek().left);
+        }
+        TreeNode node = stack.poll();
+        if(hasNext()) stack.peek().left = null;
+        if(node.right != null) stack.push(node.right);
+        return node.val;
+    }
+    
+    public boolean hasNext() {
+        return !stack.isEmpty();
+    }
+}
+
+/**
+ class BSTIterator {
+    Deque<TreeNode> stack ;
+    public BSTIterator(TreeNode root) {
+        stack = new ArrayDeque<>();
         pushAllLeft(root);
     }
     
@@ -37,10 +60,4 @@ class BSTIterator {
         }
     }
 }
-
-/**
- * Your BSTIterator object will be instantiated and called as such:
- * BSTIterator obj = new BSTIterator(root);
- * int param_1 = obj.next();
- * boolean param_2 = obj.hasNext();
  */
