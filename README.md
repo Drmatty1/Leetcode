@@ -278,6 +278,7 @@
 | [0678-valid-parenthesis-string](https://github.com/Drmatty1/Leetcode/tree/master/0678-valid-parenthesis-string) |
 | [0767-reorganize-string](https://github.com/Drmatty1/Leetcode/tree/master/0767-reorganize-string) |
 | [0846-hand-of-straights](https://github.com/Drmatty1/Leetcode/tree/master/0846-hand-of-straights) |
+| [0860-lemonade-change](https://github.com/Drmatty1/Leetcode/tree/master/0860-lemonade-change) |
 | [0871-minimum-number-of-refueling-stops](https://github.com/Drmatty1/Leetcode/tree/master/0871-minimum-number-of-refueling-stops) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Drmatty1/Leetcode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0976-largest-perimeter-triangle](https://github.com/Drmatty1/Leetcode/tree/master/0976-largest-perimeter-triangle) |
@@ -540,6 +541,7 @@
 | [0835-image-overlap](https://github.com/Drmatty1/Leetcode/tree/master/0835-image-overlap) |
 | [0846-hand-of-straights](https://github.com/Drmatty1/Leetcode/tree/master/0846-hand-of-straights) |
 | [0853-car-fleet](https://github.com/Drmatty1/Leetcode/tree/master/0853-car-fleet) |
+| [0860-lemonade-change](https://github.com/Drmatty1/Leetcode/tree/master/0860-lemonade-change) |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/Drmatty1/Leetcode/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 | [0871-minimum-number-of-refueling-stops](https://github.com/Drmatty1/Leetcode/tree/master/0871-minimum-number-of-refueling-stops) |
 | [0877-stone-game](https://github.com/Drmatty1/Leetcode/tree/master/0877-stone-game) |
