@@ -1,23 +1,19 @@
 class Trie {
-    class Node{
-        Node []child;
-        boolean end;
-        Node(){
-            child = new Node[26];
-            end = false;
-        }
-    }
-    Node root;
+    
+    Trie []child ;
+    boolean end;
+    
     public Trie() {
-        root = new Node();
+        child = new Trie[26];
+        end = false;
     }
     
     public void insert(String word) {
-        Node curr = root;
+        Trie curr = this;
         for(char c: word.toCharArray()){
             int idx = c-'a';
             if(curr.child[idx] == null){
-                curr.child[idx] = new Node();
+                curr.child[idx] = new Trie();
             }
             curr = curr.child[idx];
         }
@@ -25,7 +21,7 @@ class Trie {
     }
     
     public boolean search(String word) {
-        Node curr = root;
+        Trie curr = this;
         for(char c: word.toCharArray()){
             int idx = c-'a';
             if(curr.child[idx] == null){
@@ -37,7 +33,7 @@ class Trie {
     }
     
     public boolean startsWith(String prefix) {
-        Node curr = root;
+        Trie curr = this;
         for(char c: prefix.toCharArray()){
             int idx = c-'a';
             if(curr.child[idx] == null){
