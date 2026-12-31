@@ -3,7 +3,9 @@ class Solution {
     int row ;
     int col ;
     char[][] board;
-    Set<String> done;
+    // Set<String> done;
+    List<String> ans;
+
     class Trie {
         class Node{
             Node []child;
@@ -42,7 +44,8 @@ class Solution {
 
             if(curr == null) return ;
             if(curr.end){
-                done.add(new String(temp));
+                ans.add(new String(temp));
+                curr.end = false;
             }
 
             char old = board[i][j];
@@ -68,14 +71,14 @@ class Solution {
         col = board[0].length;
         this.board = board;
 
-        done = new HashSet<>();
+        ans = new ArrayList<>();
 
         Trie trie = new Trie();
         for(String w: words) trie.insert(w);
 
         trie.find();
 
-        return new ArrayList<>(done);
+        return ans;
     }
 }
 
