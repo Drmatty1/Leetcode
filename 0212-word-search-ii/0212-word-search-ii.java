@@ -1,82 +1,81 @@
 
 class Solution {
-
-    boolean dfs(int ind, int i, int j,
-                char[][] board, String word,
-                int row, int col) {
-
-        if (ind == word.length())
-            return true;
-
-        if (i < 0 || i >= row || j < 0 || j >= col)
-            return false;
-
-        if (board[i][j] != word.charAt(ind))
-            return false;
-
-        char original = board[i][j];
-        board[i][j] = '$';
-
-        boolean ans =
-                dfs(ind + 1, i + 1, j, board, word, row, col) ||
-                dfs(ind + 1, i - 1, j, board, word, row, col) ||
-                dfs(ind + 1, i, j + 1, board, word, row, col) ||
-                dfs(ind + 1, i, j - 1, board, word, row, col);
-
-        board[i][j] = original;
-
-        return ans;
-    }
-
-    public List<String> findWords(char[][] board, String[] words) {
-
-        int row = board.length;
-        int col = board[0].length;
-
-        List<String> ans = new ArrayList<>();
-
-        // Store all positions for each character
-        List<int[]>[] positions = new ArrayList[26];
-
-        for (int i = 0; i < 26; i++)
-            positions[i] = new ArrayList<>();
-
-        for (int i = 0; i < row; i++) {
-            for (int j = 0; j < col; j++) {
-                positions[board[i][j] - 'a'].add(new int[]{i, j});
+    int row ;
+    int col ;
+    char[][] board;
+    Set<String> done;
+    class Trie {
+        class Node{
+            Node []child;
+            boolean end;
+            Node(){
+                child = new Node[26];
+                end = false;
             }
         }
-
-        for (String word : words) {
-
-            boolean reversed = false;
-
-            // Start from the character which occurs
-            // fewer times on the board.
-            if (positions[word.charAt(word.length() - 1) - 'a'].size()
-                    < positions[word.charAt(0) - 'a'].size()) {
-
-                word = new StringBuilder(word).reverse().toString();
-                reversed = true;
+        Node root;
+        public Trie() {
+            root = new Node();
+        }
+        
+        public void insert(String word) {
+            Node curr = root;
+            for(char c: word.toCharArray()){
+                int idx = c-'a';
+                if(curr.child[idx] == null){
+                    curr.child[idx] = new Node();
+                }
+                curr = curr.child[idx];
             }
-
-            int startChar = word.charAt(0) - 'a';
-
-            for (int[] pos : positions[startChar]) {
-
-                if (dfs(0, pos[0], pos[1],
-                        board, word, row, col)) {
-
-                    if (reversed)
-                        word = new StringBuilder(word).reverse().toString();
-
-                    ans.add(word);
-                    break;
+            curr.end = true;
+        }
+        
+        public void find() {
+            for(int i=0; i<row; i++){
+                for(int j=0; j<col; j++){
+                    dfs(root.child[board[i][j]-'a'],i,j, new StringBuilder().append(board[i][j]));
                 }
             }
         }
+        
+        public void dfs(Node curr, int i, int j, StringBuilder temp) {
 
-        return ans;
+            if(curr == null) return ;
+            if(curr.end){
+                done.add(new String(temp));
+            }
+
+            char old = board[i][j];
+            board[i][j] = '#';
+
+            for(int []d: new int[][]{{0,1},{0,-1},{1,0},{-1,0}}){
+                int ni = i+d[0],nj = j+d[1];
+                if(ni>=0 && ni<row && nj>=0 && nj<col ){
+                    char next = board[ni][nj];
+                    if(next == '#') continue;
+                    temp.append(next);
+                    dfs(curr.child[next-'a'],ni,nj,temp);
+                    temp.deleteCharAt(temp.length()-1);
+                }
+            }
+
+            board[i][j] = old;
+        }
+    }
+
+    public List<String> findWords(char[][] board, String[] words) {
+        row = board.length;
+        col = board[0].length;
+        this.board = board;
+
+        done = new HashSet<>();
+
+        Trie trie = new Trie();
+        for(String w: words) trie.insert(w);
+
+        trie.find();
+
+        return new ArrayList<>(done);
     }
 }
 
