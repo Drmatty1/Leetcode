@@ -1,47 +1,68 @@
+class TrieNode {
+    TrieNode[] children = new TrieNode[26];
+    boolean isEnd = false;
+}
+
 class Trie {
-    
-    Trie []child ;
-    boolean end;
-    
+
+    private TrieNode root;
+
     public Trie() {
-        child = new Trie[26];
-        end = false;
+        root = new TrieNode();
     }
     
     public void insert(String word) {
-        Trie curr = this;
-        for(char c: word.toCharArray()){
-            int idx = c-'a';
-            if(curr.child[idx] == null){
-                curr.child[idx] = new Trie();
+        TrieNode current = root;
+
+        for(char ch : word.toCharArray())
+        {
+            int index = ch - 'a';
+
+            if(current.children[index] == null)
+            {
+                current.children[index] = new TrieNode(); 
             }
-            curr = curr.child[idx];
+
+            current= current.children[index];
         }
-        curr.end = true;
+
+        current.isEnd = true;
     }
     
     public boolean search(String word) {
-        Trie curr = this;
-        for(char c: word.toCharArray()){
-            int idx = c-'a';
-            if(curr.child[idx] == null){
+        TrieNode current = root;
+
+        for(char ch : word.toCharArray())
+        {
+            int index = ch - 'a';
+
+            if(current.children[index] == null)
+            {
                 return false;
             }
-            curr = curr.child[idx];
+
+            current = current.children[index];
         }
-        return (curr.end==true) ;
+
+        return current.isEnd;
     }
     
     public boolean startsWith(String prefix) {
-        Trie curr = this;
-        for(char c: prefix.toCharArray()){
-            int idx = c-'a';
-            if(curr.child[idx] == null){
+        TrieNode current = root;
+
+        for(char ch : prefix.toCharArray())
+        {
+            int index = ch - 'a';
+
+            if(current.children[index] == null)
+            {
                 return false;
             }
-            curr = curr.child[idx];
+
+            current = current.children[index];
         }
-        return true ;
+
+        return true;
     }
 }
 
