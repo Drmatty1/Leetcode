@@ -27,24 +27,23 @@ class WordDictionary {
 
         if(i>=0 && j>=0){
             for(int p=0; p<26; p++){
-                char old1 = temp.charAt(i);
+                // char old1 = temp.charAt(i);
                 temp.setCharAt(i,(char)(p+'a'));
                 for(int q=0; q<26; q++){
                     char old2 = temp.charAt(j);
                     temp.setCharAt(j,(char)(q+'a'));
-                    // System.out.println(temp);
                     if(set.contains(temp.toString())) return true;
-                    temp.setCharAt(j,old2);
+                    // temp.setCharAt(j,old2);
                 }
-                temp.setCharAt(i,old1);
+                // temp.setCharAt(i,old1);
             }
         }
         if(i>=0){
             for(int p=0; p<26; p++){
-                char old1 = temp.charAt(i);
+                // char old1 = temp.charAt(i);
                 temp.setCharAt(i,(char)(p+'a'));
                 if(set.contains(temp.toString())) return true;
-                temp.setCharAt(i,old1);
+                // temp.setCharAt(i,old1);
             }
         }
         else {
